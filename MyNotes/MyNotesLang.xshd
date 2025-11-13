@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<SyntaxDefinition name="MyNotesLang" xmlns="http://icsharpcode.net/sharpdevelop/syntaxdefinition/2008">
+  <Color name="String" foreground="#00FF00" /> <!-- Green -->
+  <Color name="Comment" foreground="#0000FF" /> <!-- Blue -->
+  <Color name="Parentheses" foreground="#FF0000" /> <!-- Red -->
+  <Color name="Bold" foreground="#800080" /> <!-- Purple -->
+  <Color name="Normal" foreground="#FFA500" /> <!-- Orange -->
+
+  <RuleSet>
+    <Span color="String" begin="\"" end="\"" />
+    <Span color="Comment" begin="//" end="$" />
+    <Span color="Parentheses" begin="\(" end="\)" />
+    <Span color="Bold" begin="\*\*" end="\*\*" />
+  </RuleSet>
+</SyntaxDefinition>

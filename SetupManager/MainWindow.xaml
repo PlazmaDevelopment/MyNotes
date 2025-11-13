@@ -1,0 +1,40 @@
+﻿<Window x:Class="SetupManager.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:SetupManager"
+        mc:Ignorable="d"
+        Title="MyNotes Setup Manager" Height="500" Width="600"
+        WindowStartupLocation="CenterScreen"
+        ResizeMode="NoResize">
+    <Grid Background="#FF2D2D30">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <!-- Header -->
+        <Border Grid.Row="0" Background="#FF3C3C3C" Padding="20,10">
+            <TextBlock Text="MyNotes Setup Manager" FontSize="18" FontWeight="Bold" Foreground="White" HorizontalAlignment="Center"/>
+        </Border>
+
+        <!-- Content Frame -->
+        <Frame x:Name="contentFrame" Grid.Row="1" NavigationUIVisibility="Hidden" Margin="20"/>
+
+        <!-- Navigation Buttons -->
+        <Border Grid.Row="2" Background="#FF3C3C3C" Padding="20">
+            <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="Auto"/>
+                    <ColumnDefinition Width="Auto"/>
+                </Grid.ColumnDefinitions>
+
+                <Button x:Name="backButton" Grid.Column="1" Content="Back" Width="80" Margin="0,0,10,0" Click="BackButton_Click" IsEnabled="False"/>
+                <Button x:Name="nextButton" Grid.Column="2" Content="Next" Width="80" Click="NextButton_Click"/>
+            </Grid>
+        </Border>
+    </Grid>
+</Window>
